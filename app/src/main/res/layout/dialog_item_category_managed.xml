@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    app:cardCornerRadius="25dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/main_color"
+    app:strokeWidth="0.5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="7dp">
+
+        <TextView
+            android:id="@+id/categoryName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center"
+            android:layout_weight="1"
+            android:paddingStart="5dp"
+            android:text="Category Name"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/itemInCategory"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/radius_background_selected"
+            android:backgroundTint="@color/green"
+            android:gravity="center"
+            android:text="500"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+        <ImageButton
+            android:id="@+id/editCategoryButton"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:background="@drawable/transparent_background"
+            android:src="@drawable/ic_edit_note"
+            android:tint="@color/main_color"
+            tools:ignore="UseAppTint" />
+
+        <ImageButton
+            android:id="@+id/deleteCategoryButton"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="3dp"
+            android:background="@drawable/transparent_background"
+            android:src="@drawable/ic_delete"
+            app:tint="@color/red" />
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

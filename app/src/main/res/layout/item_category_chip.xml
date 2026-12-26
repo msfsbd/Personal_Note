@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/categoryChip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:checkable="true"
+    android:gravity="center"
+    android:textAlignment="center"
+    app:chipEndPadding="12dp"
+    app:chipIconSize="15dp"
+    app:chipStartPadding="8dp"
+    app:ensureMinTouchTargetSize="false"
+    app:iconStartPadding="4dp"
+    app:textEndPadding="4dp"
+    app:textStartPadding="4dp" />

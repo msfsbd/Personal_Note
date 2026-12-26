@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/zoomInformation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:padding="12dp"
+        android:text="Font Size Info"
+        android:textSize="17sp"
+        app:drawableTint="@color/green" />
+
+    <LinearLayout
+        android:id="@+id/informationLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/fontSizeInformation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_border"
+            android:justificationMode="inter_word"
+            android:padding="5dp"
+            android:text="@string/text_zooming_info"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/fontChange"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="@string/change_font_style"
+        android:textSize="17sp" />
+
+    <LinearLayout
+        android:id="@+id/fontLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/bensenFont"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:fontFamily="@font/bensen"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="বেনসেল হ্যান্ডরাইটিং"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/solaimanLipiFont"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:fontFamily="@font/solaimanlipi"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="সোলাইমান লিপি"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/customFont"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Custom Font"
+            android:textSize="17sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textColorLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="Note Text Color"
+        android:textSize="17sp" />
+
+    <LinearLayout
+        android:id="@+id/textColorLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/textColorPreview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Preview"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/changeTextColor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Change Color"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textAlignmentLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="Note Text Alignment"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@+id/textMoveNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="Move Another Category"
+        android:textSize="17sp"
+        app:drawableEndCompat="@drawable/arrow_drop_down" />
+
+    <LinearLayout
+        android:id="@+id/textAlignmentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/alignLeft"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Left"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/alignCenter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Center"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/alignRight"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/radius_background"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Right"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/enableLink"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="@string/enable_text_Link"
+        android:textSize="17sp" />
+
+    <LinearLayout
+        android:id="@+id/linkLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Long Click For Change Detect Color"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/urlLink"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/radius_background"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="Url Link"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/phoneLink"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/radius_background"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="Phone Link"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/emailLink"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/radius_background"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="Email Link"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/saveScrollLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="@string/save_scroll_switch_label"
+        android:textSize="16sp" />
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/saveScrollSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:paddingHorizontal="10dp"
+        android:text="@string/save_scroll_switch_text"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/autoScrollLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="@string/auto_scroll_switch_label"
+        android:textSize="17sp" />
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/autoScrollSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/radius_background"
+        android:paddingHorizontal="10dp"
+        android:text="@string/auto_scroll_switch_text"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/autoScrollSpeedSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8sp"
+        android:layout_marginTop="8dp"
+        android:stepSize="1"
+        android:valueFrom="1"
+        android:valueTo="10"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/resetSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:padding="12dp"
+        android:text="Reset Settings"
+        android:textSize="17sp" />
+
+</LinearLayout>

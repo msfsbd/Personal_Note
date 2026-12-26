@@ -1,0 +1,65 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Welcome & Guide",
+      "icon": "ic_category_default",
+      "is_pinned": false,
+      "is_locked": false,
+      "items": [
+        {
+          "id": 1,
+          "categoryId": 1,
+          "title": "স্বাগতম!",
+          "description": "বিসমিল্লাহির রাহমানির রাহীম।\\n\\nPersonal Note অ্যাপ দিয়ে আপনি ক্যাটাগরি অনুযায়ী নোট রাখতে পারবেন, পিন/লক করতে পারবেন, সার্চ করতে পারবেন, এবং সহজে ব্যাকাপ/রিস্টোর করতে পারবেন। নিচে বিস্তারিত গাইড দেখুন।",
+          "dateTime": "18-12-2025 Thu 12.47AM",
+          "is_pinned": false,
+          "is_locked": false,
+          "is_favorite": false
+        },
+        {
+          "id": 2,
+          "categoryId": 1,
+          "title": "ক্যাটাগরি ট্যাব",
+          "description": "• ক্যাটাগরি তৈরি/ডিলিট/পিন/লক\\n• লং-প্রেস করে একাধিক ক্যাটাগরি সিলেক্ট\\n• ক্যাটাগরি খুলে আইটেম দেখা\\n• গ্রিড কাউন্ট সেটিং: ১/২/৩/৪ কলাম (Manage Categories → Grid)\\n• ক্যাটাগরি অর্ডার কাস্টমাইজ: লং-প্রেস করে ম্যানেজে গিয়ে অর্ডার পরিবর্তন",
+          "dateTime": "18-12-2025 Thu 12.47AM",
+          "is_pinned": false,
+          "is_locked": false,
+          "is_favorite": false
+        },
+        {
+          "id": 3,
+          "categoryId": 1,
+          "title": "নোট/আইটেম ট্যাব",
+          "description": "• নোট অ্যাড/এডিট/ডিলিট\\n• লং-প্রেসে মাল্টি-সিলেক্ট করে পিন/লক/মুভ\\n• Move to Category: সিলেক্টেড নোট অন্য ক্যাটাগরিতে পাঠান\\n• সার্চ: টাইটেল/ডেসক্রিপশন দিয়ে ফিল্টার\\n• কাস্টমাইজেশন: টাইটেল/ডেস্ক্রিপশন ফন্ট সাইজ, কর্নার রেডিয়াস, স্ট্রোক উইডথ",
+          "dateTime": "18-12-2025 Thu 12.47AM",
+          "is_pinned": false,
+          "is_locked": false,
+          "is_favorite": false
+        },
+        {
+          "id": 4,
+          "categoryId": 1,
+          "title": "ব্যাকাপ ও রিস্টোর",
+          "description": "• ব্যাকাপ: Settings → Manage Categories → Backup\\n• রিস্টোর: একই জায়গা থেকে Restore\\n• ব্যাকাপে data.json ও সব সেটিংস (shared_prefs/*.xml) ZIP-এ থাকে\\n• রিস্টোরের পর সঙ্গে সঙ্গে আপনার কাস্টম সেটিংস প্রযোজ্য হবে",
+          "dateTime": "18-12-2025 Thu 12.47AM",
+          "is_pinned": false,
+          "is_locked": false,
+          "is_favorite": false
+        },
+        {
+          "id": 5,
+          "categoryId": 1,
+          "title": "লক ও সিকিউরিটি",
+          "description": "• বায়োমেট্রিক দিয়ে লক/আনলক সাপোর্ট\\n• লক করা নোট দেখতে বায়োমেট্রিক অথেনটিকেশন লাগে\\n• অ্যাপ-লেভেল থিম ও টাইটেল কাস্টমাইজ করুন Manage থেকে",
+          "dateTime": "18-12-2025 Thu 12.47AM",
+          "is_pinned": false,
+          "is_locked": false,
+          "is_favorite": false
+        }
+      ]
+    }
+  ]
+}
+  ]
+}

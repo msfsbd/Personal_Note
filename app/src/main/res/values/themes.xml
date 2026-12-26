@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="NewApi">
+    <!-- Base theme -->
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/main_color</item>
+        <item name="android:navigationBarColor">@color/main_color</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorPrimary">@color/dynamic_main_color</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="colorControlActivated">@color/main_color</item>
+        <item name="android:thumbTint">@color/main_color</item>
+
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC6</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorSurface">@color/light_background</item>
+        <item name="cardBackgroundColor">@color/light_background</item>
+        <item name="android:fontFamily">@font/bensen</item>
+    </style>
+
+    <style name="AppTheme.Bensen" parent="AppTheme">
+        <item name="android:fontFamily">@font/bensen</item>
+        <item name="lineHeight">20dp</item>
+    </style>
+
+    <style name="AppTheme.SolaimanLipi" parent="AppTheme">
+        <item name="android:fontFamily">@font/solaimanlipi</item>
+    </style>
+
+    <style name="Theme.PersonalNote" parent="AppTheme" />
+</resources>

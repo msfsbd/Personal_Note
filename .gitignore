@@ -19,5 +19,3 @@ key.properties
 
 # Project exclude paths
 /.vscode/
-/app/
-/gradle/

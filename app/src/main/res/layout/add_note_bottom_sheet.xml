@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/titleFontSize"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="Title Font Size"
+        android:textSize="17sp" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/titleFontSizeSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stepSize="1"
+        android:valueFrom="12"
+        android:valueTo="30"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/descriptionFontSize"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="Description Font Size"
+        android:textSize="17sp" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/descriptionFontSizeSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8sp"
+        android:stepSize="1"
+        android:valueFrom="12"
+        android:valueTo="30"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/editTextCornerRadius"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:drawableEnd="@drawable/arrow_drop_down"
+        android:drawableTint="@color/green"
+        android:padding="12dp"
+        android:text="EditText Corner Radius"
+        android:textSize="17sp" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/editTextCornerRadiusSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8sp"
+        android:stepSize="1"
+        android:valueFrom="12"
+        android:valueTo="100"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/renumberList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/radius_background"
+        android:padding="12dp"
+        android:text="Renumber List"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@+id/bulletList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/radius_background"
+        android:padding="12dp"
+        android:text="Bullet List"
+        android:textSize="17sp" />
+
+</LinearLayout>

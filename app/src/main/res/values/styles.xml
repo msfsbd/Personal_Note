@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CustomTabLayout" parent="AppTheme">
+        <item name="android:layout_width">match_parent</item>
+        <!--<item name="android:layout_height">45dp</item>-->
+        <!--<item name="tabIndicatorColor">@color/white</item>-->
+        <item name="android:background">@android:color/transparent</item>
+        <item name="tabIndicatorFullWidth">@android:attr/state_selected</item>
+        <!--<item name="tabBackground">@drawable/tab_background</item>-->
+        <item name="tabIndicatorHeight">0dp</item>
+        <item name="tabMode">scrollable</item>
+        <!--<item name="tabGravity">center</item>-->
+        <item name="android:stateListAnimator">@anim/state_list_animator</item>
+        <item name="tabPaddingStart">12dp</item>
+        <item name="tabPaddingEnd">12dp</item>
+        <item name="android:layout_marginBottom">3dp</item>
+        <item name="tabSelectedTextColor">?attr/colorPrimary</item>
+        <item name="tabTextColor">?attr/colorOnSurface</item>
+        <item name="tabRippleColor">@null</item>
+        <item name="tabTextAppearance">@style/CustomTabText</item>
+    </style>
+
+    <style name="CustomTabText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:gravity">center</item>
+        <item name="fontFamily">@font/solaimanlipi</item>
+    </style>
+
+    <style name="AppTextInputLayout" parent="AppTheme">
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeWidth">0.5dp</item>
+        <item name="boxStrokeWidthFocused">0.5dp</item>
+    </style>
+
+    <style name="TextInputRadiusLayout" parent="AppTextInputLayout">
+        <item name="boxCornerRadiusTopStart">50dp</item>
+        <item name="boxCornerRadiusTopEnd">50dp</item>
+        <item name="boxCornerRadiusBottomStart">50dp</item>
+        <item name="boxCornerRadiusBottomEnd">50dp</item>
+    </style>
+
+</resources>

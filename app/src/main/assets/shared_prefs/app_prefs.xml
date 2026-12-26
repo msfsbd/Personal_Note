@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <float name="corner_radius" value="45.0" />
+    <int name="grid_column_count" value="1" />
+    <float name="item_stroke_width" value="0.29999998" />
+</map>

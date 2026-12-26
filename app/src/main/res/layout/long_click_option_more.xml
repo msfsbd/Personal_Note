@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:ignore="UseAppTint">
+
+    <LinearLayout
+        android:id="@+id/optionLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/radius_background"
+        android:orientation="vertical"
+        android:padding="3dp"
+        android:tag="view_background"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/deleteButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/transparent_background"
+                android:contentDescription="DeleteButton"
+                android:src="@drawable/ic_delete"
+                android:stateListAnimator="@anim/state_list_animator" />
+
+            <ImageButton
+                android:id="@+id/pinNoteButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/transparent_background"
+                android:contentDescription="pinNoteButton"
+                android:src="@drawable/ic_pin"
+                android:stateListAnimator="@anim/state_list_animator"
+                android:tint="@color/main_color" />
+
+            <LinearLayout
+                android:id="@+id/undoRedoLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/undoButton"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="5dp"
+                    android:background="@drawable/transparent_background"
+                    android:contentDescription="undoButton"
+                    android:src="@drawable/ic_undo"
+                    android:tint="@color/main_color"
+                    android:stateListAnimator="@anim/state_list_animator" />
+
+                <ImageButton
+                    android:id="@+id/redoButton"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/transparent_background"
+                    android:contentDescription="redoButton"
+                    android:src="@drawable/ic_redo"
+                    android:tint="@color/main_color"
+                    android:stateListAnimator="@anim/state_list_animator" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/selectedCountTextView"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/transparent_background"
+                android:gravity="center"
+                android:text="500"
+                android:textSize="12sp" />
+
+            <ImageButton
+                android:id="@+id/lockNoteButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/transparent_background"
+                android:contentDescription="lockNote"
+                android:src="@drawable/ic_lock" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

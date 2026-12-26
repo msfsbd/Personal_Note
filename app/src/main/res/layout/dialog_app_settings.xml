@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:ignore="UseCompatTextViewDrawableXml">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="App Settings"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- App Title Settings -->
+            <TextView
+                android:id="@+id/appTitleChange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/radius_background"
+                android:drawableEnd="@drawable/arrow_drop_down"
+                android:padding="12dp"
+                android:text="@string/change_title"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:id="@+id/appNameLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/etAppName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:inputType="text"
+                    android:padding="8dp" />
+
+                <Button
+                    android:id="@+id/buttonSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:text="@string/save" />
+            </LinearLayout>
+
+            <!-- Theme Settings -->
+            <TextView
+                android:id="@+id/themeChange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/radius_background"
+                android:drawableEnd="@drawable/arrow_drop_down"
+                android:padding="12dp"
+                android:text="@string/change_theme"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:id="@+id/themeLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/lightMode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:text="Light" />
+
+                <TextView
+                    android:id="@+id/darkMode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:text="Dark" />
+
+                <TextView
+                    android:id="@+id/systemDefault"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:text="Default" />
+            </LinearLayout>
+
+            <!-- Font Style Settings -->
+            <TextView
+                android:id="@+id/fontChange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/radius_background"
+                android:drawableEnd="@drawable/arrow_drop_down"
+                android:padding="12dp"
+                android:text="@string/change_font_style"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:id="@+id/fontLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/bensenFont"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="1.5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:fontFamily="@font/bensen"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="বেনসেল" />
+
+                <TextView
+                    android:id="@+id/solaimanLipiFont"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="1.5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:fontFamily="@font/solaimanlipi"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="সোলাইমান" />
+            </LinearLayout>
+
+            <!-- Backup & Restore -->
+            <TextView
+                android:id="@+id/cloudBackup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/radius_background"
+                android:drawableEnd="@drawable/arrow_drop_down"
+                android:padding="12dp"
+                android:text="Google Backup"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/backupRestoreNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/radius_background"
+                android:drawableEnd="@drawable/arrow_drop_down"
+                android:padding="12dp"
+                android:text="@string/backup_amp_restore"
+                android:textSize="17sp" />
+
+            <LinearLayout
+                android:id="@+id/backupRestoreLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/backupNote"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="@string/backup_note" />
+
+                <TextView
+                    android:id="@+id/restoreNote"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_background"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="@string/restore_note" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/app_version" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
